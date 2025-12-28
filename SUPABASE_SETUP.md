@@ -9,7 +9,7 @@ This guide will help you set up Supabase for CryptoPulse with user authenticatio
 3. Create a new project:
    - Choose an organization (or create one)
    - Project name: `crypto-pulse` (or any name you like)
-   - Database password: Choose a strong password (save it!)
+   - Database password: Choose a strong password (save it!) MunchieIsFat#1
    - Region: Choose closest to you
    - Click "Create new project"
 
@@ -17,7 +17,7 @@ This guide will help you set up Supabase for CryptoPulse with user authenticatio
 
 1. In your Supabase project dashboard, go to **Settings** → **API**
 2. You'll see:
-   - **Project URL** (copy this)
+   - **Project URL** (copy this) 
    - **anon/public key** (copy this - it's safe to use in frontend)
 
 ## Step 3: Create the Database Table
